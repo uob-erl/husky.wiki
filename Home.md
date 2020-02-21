@@ -20,6 +20,10 @@ For remote desktop:
 run in husky terminal vncserver
 use remmina remote desktop to connect to husky, pass: 123456789
 
+For camera:
+user: root
+password: clearpath
+
 for husky run 
 
 slam and movebase on ocu 
